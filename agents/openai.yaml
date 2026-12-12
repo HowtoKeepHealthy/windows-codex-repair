@@ -1,0 +1,4 @@
+interface:
+  display_name: "Windows Codex 重连修复与更新"
+  short_description: "排查 Windows 版 Codex 首条消息重连、商店卡下载和版本未切换"
+  default_prompt: "用 $windows-codex-repair 检查 Windows 版 Codex 的连接和更新状态，根据我的要求处理，保持其他应用的网络设置不变。"
